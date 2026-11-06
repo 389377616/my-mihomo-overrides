@@ -560,6 +560,7 @@ rule-providers:
     type: http
 
 rules:
+  - "DOMAIN-SUFFIX,1ms.run,全球直连"
   - "RULE-SET,LocalAreaNetwork,全球直连"
   - "RULE-SET,UnBan,全球直连"
   - "RULE-SET,BanAD,广告拦截"
