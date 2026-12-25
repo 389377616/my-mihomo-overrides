@@ -66,8 +66,8 @@ proxy-groups:
     include-all: true
     exclude-filter: (?i)港|HK|hk|Hong Kong|HongKong|hongkong
     proxies:
-      - 节点选择
       - GPT节点
+      - 节点选择
       - 自动选择
       - 狮城节点
       - 台湾节点
